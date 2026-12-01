@@ -2,33 +2,42 @@ project:
   type: website
   resources:
     - cv.pdf
+    - assets/fonts/
 
 website:
   title: "Hans-Martin Heyn"
   site-url: https://martinheyn.github.io
-  description: "Software Engineering for AI"
+  search: false
+  description: "Senior lecturer in Software Engineering for AI and Environmental Informatics at the University of Gothenburg and Chalmers University of Technology."
   open-graph:
-    locale: se_SE
-  twitter-card:
-    creator: "@martin_heyn"
-  comments:
-    utterances:
-      repo: martinheyn/martinheyn_webdev
+    locale: en_GB
   navbar:
-    left:
+    right:
       - text: "Home"
-        href: index.html
-      - text: "Papers"
-        href: papers
+        href: index.md
+      - text: "Publications"
+        href: papers/index.md
+      - text: "Curiosity Lab"
+        href: curiosity-lab/index.md
+      - text: "Teaching"
+        href: teaching/index.md
+      - text: "Supervision"
+        href: theses/index.md
       - text: "Service"
-        href: service
-      - text: "Available Theses"
-        href: theses
-
+        href: service/index.md
   page-footer:
-    center: "© Copyright 2024 Hans-Martin Heyn. CC-BY-NC 4.0., except if stated otherwise."
-  cookie-consent: true
+    center: "© 2026 Hans-Martin Heyn · Content licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), except where stated otherwise."
+
 format:
   html:
-    theme: [yeti]
-    css: styles.css
+    lang: en
+    theme:
+      light: [assets/base.scss, assets/light.scss]
+      dark: [assets/base.scss, assets/dark.scss]
+    respect-user-color-scheme: true
+    css: assets/fonts.css
+    filters:
+      - assets/publications.lua
+    toc: false
+    anchor-sections: false
+    link-external-newwindow: false

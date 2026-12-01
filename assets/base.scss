@@ -1,0 +1,217 @@
+/*-- scss:defaults --*/
+// Shared typography & layout. Colours live in light.scss / dark.scss.
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$headings-font-family:   "Source Serif 4", Georgia, "Times New Roman", serif;
+$font-size-root:         17px;
+$line-height-base:       1.65;
+$headings-font-weight:   600;
+$headings-line-height:   1.25;
+$link-decoration:        none;
+$grid-body-width:        760px;   // one calm reading column
+$border-radius:          6px;
+
+/*-- scss:rules --*/
+
+// ---------- Base ----------
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a { text-underline-offset: 0.2em; }
+a:hover { text-decoration: underline; }
+
+h1, h2, h3 { letter-spacing: -0.01em; }
+
+h2 {
+  font-size: 1.45rem;
+  margin-top: 2.6rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid $rule;
+}
+h3 { font-size: 1.15rem; margin-top: 2rem; }
+
+#title-block-header { margin-bottom: 2rem; }
+#title-block-header .title {
+  font-family: $headings-font-family;
+  font-size: 2.3rem;
+  font-weight: 600;
+}
+.quarto-title .subtitle,
+#title-block-header .subtitle {
+  font-family: $font-family-sans-serif;
+  color: $text-muted;
+  font-size: 1.05rem;
+  font-weight: 400;
+  margin-top: 0.4rem;
+}
+
+// ---------- Navbar ----------
+.navbar {
+  border-bottom: 1px solid $rule;
+  box-shadow: none;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+.navbar-brand .navbar-title {
+  font-family: $headings-font-family;
+  font-weight: 600;
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+}
+.navbar .nav-link {
+  font-size: 0.93rem;
+  font-weight: 450;
+}
+.navbar .nav-link.active { font-weight: 600; }
+
+// ---------- Footer ----------
+.nav-footer {
+  border-top: 1px solid $rule;
+  font-size: 0.82rem;
+}
+
+// ---------- Home: hero ----------
+.hero {
+  display: flex;
+  gap: 2.2rem;
+  align-items: center;
+  margin: 1.5rem 0 3rem;
+
+  p { margin: 0; }
+  .hero-photo {
+    width: 168px;
+    height: 168px;
+    object-fit: cover;
+    object-position: 50% 20%;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  h1 {
+    font-size: 2.4rem;
+    margin: 0 0 0.35rem;
+    border: none;
+  }
+  .hero-role {
+    display: block;
+    color: $text-muted;
+    font-size: 1.02rem;
+    line-height: 1.5;
+  }
+  .pills { margin-top: 1rem; }
+}
+@media (max-width: 600px) {
+  .hero { flex-direction: column; text-align: center; gap: 1.2rem; }
+  .hero .pills { justify-content: center; }
+}
+
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  a {
+    font-size: 0.85rem;
+    font-weight: 500;
+    padding: 0.2rem 0.75rem;
+    border-radius: 999px;
+    background: $accent-soft;
+    color: $accent;
+    &:hover { text-decoration: none; filter: brightness(0.97); }
+  }
+}
+
+// ---------- Home: news ----------
+.news ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.news li {
+  position: relative;
+  padding: 0.5rem 0 0.5rem 6rem;
+  border-bottom: 1px dashed $rule;
+  &:last-child { border-bottom: none; }
+}
+.news .date {
+  position: absolute;
+  left: 0;
+  top: 0.62rem;
+  color: $text-muted;
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 600px) {
+  .news li { padding-left: 0; }
+  .news .date { position: static; display: block; }
+}
+
+// ---------- Callout box (e.g. open thesis topics) ----------
+.note-box {
+  background: $accent-soft;
+  border-left: 3px solid $accent;
+  border-radius: $border-radius;
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  p:last-child { margin-bottom: 0; }
+  h3:first-child { margin-top: 0; }
+}
+
+// ---------- Publication / thesis entries (built by publications.lua) ----------
+.pub {
+  margin: 0 0 1.35rem;
+  line-height: 1.5;
+}
+.pub-title {
+  display: block;
+  font-weight: 600;
+}
+.pub-id {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: $text-muted;
+  border: 1px solid $rule;
+  border-radius: 4px;
+  padding: 0.05rem 0.35rem;
+  margin-right: 0.45rem;
+  vertical-align: 0.12em;
+  font-variant-numeric: tabular-nums;
+}
+.pub-meta {
+  display: block;
+  color: $text-muted;
+  font-size: 0.92rem;
+  strong { color: $body-color; font-weight: 600; }
+}
+.pub-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.35rem;
+  a {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    padding: 0.08rem 0.55rem;
+    border: 1px solid $rule;
+    border-radius: 999px;
+    color: $accent;
+    &:hover { text-decoration: none; background: $accent-soft; border-color: $accent-soft; }
+  }
+}
+
+// ---------- Service: year lines ----------
+.yearlist p {
+  padding-left: 3.6rem;
+  text-indent: -3.6rem;
+  margin-bottom: 0.6rem;
+}
+.yearlist p > strong:first-child {
+  display: inline-block;
+  width: 3.6rem;
+  text-indent: 0;
+  color: $text-muted;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}

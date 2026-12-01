@@ -1,0 +1,15 @@
+/*-- scss:defaults --*/
+// Light palette: off-white paper, ink text, slate-teal accent (ice / ocean).
+$body-bg:        #fbfaf7;
+$body-color:     #1f2628;
+$text-muted:     #5f6b6e;
+$accent:         #2c6a73;   // slate teal — 5.9:1 on $body-bg
+$accent-soft:    #e6efef;   // tinted background for pills / callouts
+$rule:           #e3e1db;   // hairlines
+$link-color:     $accent;
+$primary:        $accent;
+$navbar-bg:      $body-bg;
+$navbar-fg:      #3c4749;
+$navbar-hl:      $accent;
+$footer-bg:      $body-bg;
+$footer-fg:      $text-muted;

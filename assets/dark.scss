@@ -1,0 +1,16 @@
+/*-- scss:defaults --*/
+// Dark palette: deep polar-night slate, soft text, lighter glacier blue-teal
+// accent (the light-mode teal is too dark to read on a dark background).
+$body-bg:        #12181b;
+$body-color:     #dde3e4;
+$text-muted:     #93a0a3;
+$accent:         #86bfd0;   // glacier blue — 9:1 on $body-bg
+$accent-soft:    #1c2a2f;
+$rule:           #263236;
+$link-color:     $accent;
+$primary:        $accent;
+$navbar-bg:      $body-bg;
+$navbar-fg:      #c3cccd;
+$navbar-hl:      $accent;
+$footer-bg:      $body-bg;
+$footer-fg:      $text-muted;

@@ -1,60 +1,68 @@
 ---
-title: "Hans-Martin Heyn"
-image: me.jpg
-about:
-  template: jolla
-  links:
-    - text: LinkedIn
-      url: "https://www.linkedin.com/in/hans-martin-heyn-308461155"
-    - text: GitHub
-      icon: github
-      url: "https://github.com/martinheyn"
-    - text: Email
-      url: "mailto:heynatchalmers.se"
-    - text: CV
-      url: "cv.pdf"
-comments: false
+pagetitle: "Hans-Martin Heyn"
 ---
-::: {.column-page}
 
-## Brief biography
-I'm a senior lecturer at the [Computer Science and Engineering Department](https://www.gu.se/en/computer-science-engineering) of the University of Gothenburg and Chalmers University of Technology in Sweden.
-Currently, I'm also serving as the Director of Studies for the Master's program in Software Engineering. <br>
-My research concentrates around Software Engineering for AI, distributed cyber-physical systems, and environmental informatics. I'm especially interested in studying how to find requirements for training data and data at runtime based on prior knowledge about the problem domain. A research direction that triggered my interest for achieving this aim is causal modelling, information theory, and transfer entropy.<br>
-I'm teaching the courses **DIT357: Distributed Systems** and **DAT550 / DIT978: Advanced Software Engineering for AI/ML-Enabled Systems**. I'm also giving guest lectures in **DIT633: Development of Embedded and Real-Time Systems** and **NGEO316: AI for Earth and Environmental Sciences**.<br>
+::: {.hero}
+![](me.jpg){.hero-photo fig-alt="Portrait of Hans-Martin Heyn"}
 
-On this site I keep a list of [my publications](papers), [my CV](cv.pdf), a list of [my services](service) and [a list of theses I supervise](theses).<br>
+::: {.hero-text}
+# Hans-Martin Heyn
 
-If you have a question or request regarding my research or teaching, please send me an e-mail. I will answer as soon as possible given that my little daughter allows me a moment of time :).
+[Senior Lecturer in Software Engineering for AI and Environmental Informatics<br>University of Gothenburg & Chalmers University of Technology]{.hero-role}
+
+::: {.pills}
+[Email](mailto:heynatchalmers.se) [CV](cv.pdf) [Google Scholar](https://scholar.google.com/citations?user=Pd5pmvQAAAAJ) [ORCID](https://orcid.org/0000-0003-2402-304X) [GitHub](https://github.com/martinheyn) [LinkedIn](https://www.linkedin.com/in/hans-martin-heyn-308461155)
+:::
+:::
+:::
+
+## About
+
+I'm a senior lecturer at the [Department of Computer Science and Engineering](https://www.gu.se/en/computer-science-engineering), shared by the University of Gothenburg (GU) and Chalmers University of Technology in Sweden. I also serve as Director of Studies for the Master's programmes in Software and AI Engineering at GU and Software Engineering at Chalmers.
+
+My research is on Software Engineering for AI, distributed cyber-physical systems, and environmental informatics. I'm especially interested in studying about how prior knowledge about a problem domain can be integrated into AI by for example setting requirements for training data and for data at runtime. Causal modelling, information theory, and transfer entropy offer methods I find most promising for this research. In the [Curiosity Lab](curiosity-lab/index.md) I develop and apply methods for answering curiosity-driven environmental questions.
+
+If you have a question about my research or teaching, please send me an e-mail. I will answer as soon as possible, given that my little daughter allows me a moment of time :)
+
+## News
+
+<!--
+Add new items at the top. Format:  - [Mon YYYY]{.date} What happened, with [a link](https://...).
+-->
+
+::: {.news}
+- [2026]{.date} Paper *Data Challenges in AI Systems and their Solutions* (with Y Peng and J Horkoff) accepted in the *Requirements Engineering Journal*. [Pre-print](https://doi.org/10.21203/rs.3.rs-8077403/v1)
+- [September 2026]{.date} I'm co-organising the [CauSE'27 workshop](https://causality-software-engineering.github.io/cause-workshop-2027/) on causal methods in software engineering.
+- [June 2026]{.date} Tutorial *Introduction to Causal Inference for Software Engineering* at [FSE 2026](https://conf.researchr.org/track/fse-2026/fse-2026-tutorials).
+- [February 2026]{.date} New paper in *Atmospheric Chemistry and Physics* on causal inference for mercury levels in seawater. [Read it](https://doi.org/10.5194/acp-26-4785-2026)
+:::
+
+## Selected publications
+
+::: {.publist}
+**Technical note: A framework for causal inference applied to solar radiation and temperature effects on measured levels of gaseous elemental mercury in seawater.** HM Heyn, M Nerentorp Mastromonaco. 2026. Atmospheric Chemistry and Physics 26 (7), 4785-4822. [https://doi.org/10.5194/acp-26-4785-2026](https://doi.org/10.5194/acp-26-4785-2026)
+
+**Causal models for specifying requirements in industrial ML-based software: A case study.** HM Heyn, Y Mao, R Weiß, E Knauss. 2025. Journal of Systems and Software (JSS) 229, 112691. [https://doi.org/10.1016/j.jss.2025.112691](https://doi.org/10.1016/j.jss.2025.112691)
+
+**An empirical investigation of challenges of specifying training data and runtime monitors for critical software with machine learning and their relation to architectural decisions.** HM Heyn, E Knauss, I Malleswaran, S Dinakaran. 2024. Springer Requirements Engineering Journal 29 (1), 97-117. [https://doi.org/10.1007/s00766-024-00415-4](https://doi.org/10.1007/s00766-024-00415-4)
+
+**Identifying and managing data quality requirements: a design science study in the field of automated driving.** SK Pradhan, HM Heyn, E Knauss. 2024. Springer Software Quality Journal 32 (2), 313-360. [https://doi.org/10.1007/s11219-023-09622-8](https://doi.org/10.1007/s11219-023-09622-8)
+
+**A Compositional Approach to Creating Architecture Frameworks with an Application to Distributed AI Systems.** HM Heyn, E Knauss, P Pelliccione. 2023. Journal of Systems and Software (JSS) 198, 111604. [https://doi.org/10.1016/j.jss.2022.111604](https://doi.org/10.1016/j.jss.2022.111604)
+:::
+
+[All publications →](papers/index.md)
 
 ## Education
 
-**Norwegian University of Science and Technology**, Trondheim, Norway
-
-Ph.D. in Marine Cybernetics | September 2014 - October 2018 |<br>
+**Ph.D. in Marine Cybernetics**, Norwegian University of Science and Technology (NTNU), Trondheim, Norway · 2014–2018\
 *Thesis: Motion Sensing on Vessels Operating in Sea Ice.*
 
-**RWTH Aachen University**, Aachen, Germany
-
-M.Sc. Management, Business and Economics | October 2013 - March 2016 |<br>
+**M.Sc. Management, Business and Economics**, RWTH Aachen University, Germany · 2013–2016\
 *Thesis: Route planning algorithm for electric logistic fleets in consideration of battery degradation.*
 
-M.Sc., Electrical Engineering, Information Technology and Computer Engineering | October 2010 - September 2013 |<br>
+**M.Sc. Electrical Engineering, Information Technology and Computer Engineering**, RWTH Aachen University, Germany · 2010–2013\
 *Thesis: Adaptive State- and Parameter Estimation for Lithium-Ion Batteries.*
 
-B.Sc., Electrical Engineering, Information Technology and Computer Engineering | October 2007 - September 2010 |<br>
+**B.Sc. Electrical Engineering, Information Technology and Computer Engineering**, RWTH Aachen University, Germany · 2007–2010\
 *Thesis: Safety concepts for high voltage battery storage systems.*
-<p></p>
-
-## Selected Publications
-
-**A framework for causal inference applied to solar radiation and temperature effects on measured levels of gaseous elemental mercury in seawater.** HM Heyn, M Nerentorp Mastromonaco. 2026. Atmospheric Chemistry and Physics 26(7). [https://doi.org/10.5194/acp-26-4785-2026](https://doi.org/10.5194/acp-26-4785-2026)
-
-**Causal models for specifying requirements in industrial ML-based software: A case study.** HM Heyn, Y Mao, R Weiß, E Knauss. 2025. Journal of Software and Systems (JSS). [https://doi.org/10.1016/j.jss.2025.112691](https://doi.org/10.1016/j.jss.2025.112691)
-
-**An empirical investigation of challenges of specifying training data and runtime monitor requirements for critical machine learning software and their relationship to architecture decisions.** HM Heyn, E Knauss, I Malleswaran, S Dinakaran, Requirements Engineering. 2024. Springer Requirement Engineering Journal, 1-24. [https://doi.org/10.1007/s00766-024-00415-4](https://doi.org/10.1007/s00766-024-00415-4).
-
-**Identifying and managing data quality requirements: a design science study in the field of automated driving.** SK Pradhan, HM Heyn, E Knauss. 2023. Springer Software Quality Journal, 1-48. [https://doi.org/10.1007/s11219-023-09622-8](https://doi.org/10.1007/s11219-023-09622-8)
-
-**A Compositional Approach to Creating Architecture Frameworks with an Application to Distributed AI Systems.** HM Heyn, E Knauss, P Pelliccione. 2023. Journal of Software and Systems (JSS). [https://doi.org/10.1016/j.jss.2022.111604](https://doi.org/10.1016/j.jss.2022.111604).
-:::

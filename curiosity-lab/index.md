@@ -1,0 +1,39 @@
+---
+title: "Curiosity Lab"
+subtitle: "Environmental informatics: modern computational methods for curiosity-driven environmental questions."
+---
+
+<!-- DRAFT: written from your description; please edit freely. -->
+
+::: {.note-box}
+The Curiosity Lab is a research group **in formation**. If you're a student or researcher who'd like to get involved, please get in touch by e-mail.
+:::
+
+## Asking *why*
+
+Much of environmental data science is about *what* will happen: forecasting, classifying, detecting. The Curiosity Lab is about the question that comes before and after that: **why?** Why does a measured concentration rise on sunny days? Why does a system tip from one state into another? Which of many correlated drivers is actually the cause?
+
+We apply modern computational methods to curiosity-driven questions like these about the environment, and aim for answers that are *explainable* and *checkable*, not only predictive.
+
+## Methods
+
+- **Causal inference:** structural causal models and causal discovery, to separate cause from correlation in observational environmental data.
+- **Information theory:** transfer entropy and related measures, to detect directed influence between time series.
+- **Machine learning and AI:** used where it helps, guided by domain knowledge rather than replacing it.
+- **Data quality and software engineering:** reliable research software and well-specified data requirements, so the results can be trusted and reproduced.
+
+## Selected work
+
+::: {.publist}
+**Technical note: A framework for causal inference applied to solar radiation and temperature effects on measured levels of gaseous elemental mercury in seawater.** HM Heyn, M Nerentorp Mastromonaco. 2026. Atmospheric Chemistry and Physics 26 (7), 4785-4822. [https://doi.org/10.5194/acp-26-4785-2026](https://doi.org/10.5194/acp-26-4785-2026)
+
+**An exploratory field study on the use of data management and data quality requirements in ML-enabled software applied in environmental research.** D. S. N. Mahagamarachchi, H. L. P. Chathurika. 2025. Master's thesis. [Full Text](https://gupea.ub.gu.se/bitstream/handle/2077/89841/CSE%2025-26%20SM%20PC.pdf?sequence=1)
+
+**Data Quality Reporting of Time-Series Data in Open Datasets for Environmental Research.** G. Efthymiou. 2024. Master's thesis. [Full Text](https://odr.chalmers.se/items/cd121961-7d84-4a6f-97e1-e63ebf087a65/full)
+
+**A Software Engineering Perspective on Data Quality Processes in Environmental Research.** M. Moen, M. Norén. 2024. Master's thesis. [Full Text](https://odr.chalmers.se/items/28c7f6ab-b5d2-4c7d-9982-1e1aecc72ffa)
+:::
+
+## Background
+
+Before moving into software engineering, I did my PhD in marine cybernetics, measuring and interpreting ship–ice interaction in the Arctic. The lab connects that background in environmental measurement with my current work on causal models and data requirements for AI systems.

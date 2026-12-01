@@ -1,11 +1,20 @@
-::: {.column-page}
-## Thesis topics  in 2027:
+---
+title: "Supervision"
+subtitle: "Master's theses I supervise, and how to write a thesis with me."
+---
+
+::: {.note-box}
+### Thesis topics for 2027
 I will in September announce the thesis topics for 2027. Please contact me by e-mail if you are interested in writing a thesis in my research group.
 
 An overview of further available thesis topics is published on our [institute's project website](https://chalmers.instructure.com/courses/9162).
+:::
 
+## Previously supervised master's theses
 
-### Previously supervised master theses: 
+<!-- Add new theses at the top, same format as the publications page. -->
+
+::: {.publist}
 **TH-13: Early detection of tipping points in Software Engineering.** G. Jungstedt, I. Borovac. 2026. [Full Text](https://odr.chalmers.se/items/661666ca-a1f2-4e93-a3e5-1027e1d6e10b)
 
 **TH-12: Applying and Evaluating Large Language Models for Triage at a Paediatric Emergency Department in a Swedish Hospital.** T. Järgenstedt, E. Nilsson. 2025. [Full Text](https://odr.chalmers.se/server/api/core/bitstreams/e0323e21-9292-42a8-a35c-a257d0e34be0/content)
@@ -16,7 +25,7 @@ An overview of further available thesis topics is published on our [institute's 
 
 **TH-9: Studying an Architectural Pattern for Deep Learning training code.** B. Razaq, S. Johansson. 2024. [Full Text](https://odr.chalmers.se/server/api/core/bitstreams/4bb0a4b6-93e6-48d4-b99a-5a76ed4d0c24/content)
 
-**TH-8: Requirement representation for safety-critical and fairness aware automotive perception systems: Identifying challenges for cross company collaboration.** O. Jokobsson, Z. Rohacova. 2024. [Full Text](https://odr.chalmers.se/server/api/core/bitstreams/0ea78361-4927-4cbe-ada6-c2f171de2c19/content)
+**TH-8: Requirement representation for safety-critical and fairness aware automotive perception systems: Identifying challenges for cross company collaboration.** O. Jakobsson, Z. Rohacova. 2024. [Full Text](https://odr.chalmers.se/server/api/core/bitstreams/0ea78361-4927-4cbe-ada6-c2f171de2c19/content)
 
 **TH-7: Data Quality Reporting of Time-Series Data in Open Datasets for Environmental Research.** G. Efthymiou. 2024. [Full Text](https://odr.chalmers.se/items/cd121961-7d84-4a6f-97e1-e63ebf087a65/full)
 
@@ -26,11 +35,9 @@ An overview of further available thesis topics is published on our [institute's 
 
 **TH-4: Non-functional requirements and their impact on AGV based systems.** V Svensson, M Roudsari. 2023. [Full Text](https://odr.chalmers.se/server/api/core/bitstreams/271d27f4-e7ac-4e46-92a0-0fdf62126524/content)
 
-**TH-3: Challenges in Specifying Safety-Critical Systems with AI-Components.** I Malleswaren, S Dinakaran. 2022. [Full Text](https://odr.chalmers.se/items/d130c7f0-55a1-454c-acbc-1caf59a8e0e1/full)
+**TH-3: Challenges in Specifying Safety-Critical Systems with AI-Components.** I Malleswaran, S Dinakaran. 2022. [Full Text](https://odr.chalmers.se/items/d130c7f0-55a1-454c-acbc-1caf59a8e0e1/full)
 
-**TH-2: Quality Attributes of Data in Distributed Deep Learning Architectures.** SK Pradhan, S Tungal. 2021. [Full text](https://gupea.ub.gu.se/bitstream/handle/2077/69724/gupea_2077_69724_1.pdf?sequence=1)
+**TH-2: Quality Attributes of Data in Distributed Deep Learning Architectures.** SK Pradhan, S Tungal. 2021. [Full Text](https://gupea.ub.gu.se/bitstream/handle/2077/69724/gupea_2077_69724_1.pdf?sequence=1)
 
-**TH-1: Deriving Contextual Definition and Requirements from Use Cases of Autonomous Drive.** J Linder, P Subbiah. 2021. [Full text](https://odr.chalmers.se/server/api/core/bitstreams/28435633-9c0f-4f80-8c25-b9dada76d1b9/content)
-
-
+**TH-1: Deriving Contextual Definition and Requirements from Use Cases of Autonomous Drive.** J Linder, P Subbiah. 2021. [Full Text](https://odr.chalmers.se/server/api/core/bitstreams/28435633-9c0f-4f80-8c25-b9dada76d1b9/content)
 :::

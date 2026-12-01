@@ -1,10 +1,23 @@
-::: {.column-page}
-## Pre-prints in submission / under review:
-**A Data Annotation Requirements Representation and Specification (DARS).** Y Peng, H Saeeda, HM Heyn, J Horkoff, E Knauss, F Warg. 2025. Under review. [https://arxiv.org/abs/2512.13444](https://arxiv.org/abs/2512.13444)
+---
+title: "Publications"
+subtitle: "Journal articles, conference papers and other publications. Full profile on [Google Scholar](https://scholar.google.com/citations?user=Pd5pmvQAAAAJ)."
+---
 
-**Data Challenges in AI Systems and their Solutions: A Requirements and AI Engineering Systematic Literature Review and Comparison.** Y Peng, HM Heyn, J Horkoff. 2025. Under review. [https://doi.org/10.21203/rs.3.rs-8077403/v1](https://doi.org/10.21203/rs.3.rs-8077403/v1)
+<!--
+HOW TO ADD A PUBLICATION
+Write one paragraph per entry, newest first, in this format:
 
-## Journal papers
+**J-15: Title of the paper.** HM Heyn, A Coauthor. 2027. Journal name 1 (2), 3-4. [https://doi.org/10.xxxx/yyyy](https://doi.org/10.xxxx/yyyy) [Link to pre-print](https://arxiv.org/...)
+
+The label (J-15, C-22, M-6) is optional. Links become small buttons automatically.
+Keep everything inside the ::: {.publist} ... ::: block.
+-->
+
+::: {.publist}
+## Accepted, forthcoming
+**Data Challenges in AI Systems and their Solutions: A Requirements and AI Engineering Systematic Literature Review and Comparison.** Y Peng, HM Heyn, J Horkoff. 2025. Accepted in REJ. [https://doi.org/10.21203/rs.3.rs-8077403/v1](https://doi.org/10.21203/rs.3.rs-8077403/v1)
+
+## Journal articles
 
 **J-14: Technical note: A framework for causal inference applied to solar radiation and temperature effects on measured levels of gaseous elemental mercury in seawater.** HM Heyn, M Nerentorp Mastromonaco. 2026. Atmospheric Chemistry and Physics 26 (7), 4785-4822. [https://doi.org/10.5194/acp-26-4785-2026](https://doi.org/10.5194/acp-26-4785-2026)
 
@@ -22,8 +35,7 @@
 
 **J-7: On perception safety requirements and multi sensor systems for automated driving systems.** A Cassel, C Bergenhem, OM Christensen, HM Heyn, S. Leadersson-Olsson, M. Majdandzic, P. Sun, A. Thorsen, J. Trygvesson. 2020. SAE International Journal of Advances and Current Practices in Mobility. [https://doi.org/10.4271/2020-01-0101](https://doi.org/10.4271/2020-01-0101)
 
-**J-6: Ice condition assessment using onboard accelerometers and statistical change detection.** HM Heyn, M Blanke, R Skjetne. 2019.
-IEEE Journal of Oceanic Engineering 45 (3), 898-914. [https://doi.org/10.1109/JOE.2019.2899473](https://doi.org/10.1109/JOE.2019.2899473) [Link to pre-print](https://drive.google.com/file/u/0/d/1C1iOB8ofwl1gDwuc_QeJ-BojgWsc0Qb-/view)
+**J-6: Ice condition assessment using onboard accelerometers and statistical change detection.** HM Heyn, M Blanke, R Skjetne. 2019. IEEE Journal of Oceanic Engineering 45 (3), 898-914. [https://doi.org/10.1109/JOE.2019.2899473](https://doi.org/10.1109/JOE.2019.2899473) [Link to pre-print](https://drive.google.com/file/u/0/d/1C1iOB8ofwl1gDwuc_QeJ-BojgWsc0Qb-/view)
 
 **J-5: Time-frequency analysis of acceleration data from ship-ice interaction events.** HM Heyn, R Skjetne. 2018. Cold Regions Science and Technology 156, 61-74. [https://doi.org/10.1016/j.coldregions.2018.01.019](https://doi.org/10.1016/j.coldregions.2018.01.019) [Link to pre-print](https://drive.google.com/file/u/0/d/1Ur187S7rKsLPMlkv4R3ZScrRIWborW7q/view)
 
@@ -36,6 +48,8 @@ IEEE Journal of Oceanic Engineering 45 (3), 898-914. [https://doi.org/10.1109/JO
 **J-1: Modeling and Control of a Hydraulic Simulator for Ventricular Assist Device Testing.** S Heinke, S Schwandtner, C Costante, HM Heyn, C Brendle, S Leonhardt. 2013. at-Automatisierungstechnik 61 (9), 645-655. [https://doi.org/10.1524/auto.2013.0054](https://doi.org/10.1524/auto.2013.0054)
 
 ## Conference papers
+**C-22: DARS: An Approach for Data Annotation Requirements Specifications.** Y Peng, H Saeeda, HM Heyn, J Horkoff, E Knauss, F Warg. 2026. AIRE workshop at the 34th International Requirements Engineering Conference (RE), 64-73. [https://ieeexplore.ieee.org/document/11677933](https://ieeexplore.ieee.org/document/11677933) [pre-print](https://arxiv.org/pdf/2512.13444)
+
 **C-21: From Machine Learning Documentation to Requirements: Bridging Processes with Requirements Languages.** Y Peng, HM Heyn, J Horkoff. 2025. PROFES conference 2025. [https://link.springer.com/chapter/10.1007/978-3-032-12089-2_8](https://link.springer.com/chapter/10.1007/978-3-032-12089-2_8) [pre-print](https://arxiv.org/pdf/2511.15340)
 
 **C-20: Data Annotation: A Requirements Engineering for Machine Learning Systems Perspective.** Y Peng, H Saeeda, HM Heyn, J Horkoff. 2025. 33rd IEEE International Requirements Engineering Conference (RE), 572-575. [https://ieeexplore.ieee.org/abstract/document/11190100/](https://ieeexplore.ieee.org/abstract/document/11190100/)
@@ -46,21 +60,20 @@ IEEE Journal of Oceanic Engineering 45 (3), 898-914. [https://doi.org/10.1109/JO
 
 **C-17: Automated Configuration Synthesis for Machine Learning Models: A Git-Based Requirement and Architecture Management System.** A AlShriaf, HM Heyn, E Knauss. 2024. IEEE 32nd International Requirements Engineering Conference (RE) 488-491. [https://doi.org/10.1109/RE59067.2024.00058](https://doi.org/10.1109/RE59067.2024.00058) [https://arxiv.org/pdf/2404.17244](https://arxiv.org/pdf/2404.17244)
 
-**C-16: VEDLIoT - Next generation accelerated AIoT systems and applications.** K Mika, R Griessl, N Kucza, F Porrmann, M Kaiser, ..., M Porrmann, HM Heyn, E Knauss, Y Mao, F Meierhöfer. Computing Frontiers 2023. [https://doi.org/10.1145/3587135.3592175](https://doi.org/10.1145/3587135.3592175) [https://arxiv.org/pdf/2305.05388.pdf](https://arxiv.org/pdf/2305.05388.pdf)
+**C-16: VEDLIoT - Next generation accelerated AIoT systems and applications.** K Mika, R Griessl, N Kucza, F Porrmann, M Kaiser, ..., M Porrmann, HM Heyn, E Knauss, Y Mao, F Meierhöfer. 2023. Computing Frontiers 2023. [https://doi.org/10.1145/3587135.3592175](https://doi.org/10.1145/3587135.3592175) [https://arxiv.org/pdf/2305.05388.pdf](https://arxiv.org/pdf/2305.05388.pdf)
 
 **C-15: Requirements Engineering for Automotive Perception Systems: An Interview Study.** KM Habibullah, HM Heyn, G Gay, J Horkoff, E Knauss, M Borg, A Knauss, H Sivencrona, J. Li. 2023. Requirements Engineering: Foundation for Software Quality: 29th International Working Conference, REFSQ 2023. [https://doi.org/10.1007/978-3-031-29786-1_13](https://doi.org/10.1007/978-3-031-29786-1_13) [https://arxiv.org/pdf/2302.12155](https://arxiv.org/pdf/2302.12155)
 
 **C-14: An investigation of challenges encountered when specifying training data and runtime monitors for safety critical ML applications.** HM Heyn, E Knauss, I Malleswaran, S Dinakaran. 2023. Requirements Engineering: Foundation for Software Quality: 29th International Working Conference, REFSQ 2023. [https://doi.org/10.1007/978-3-031-29786-1_14](https://doi.org/10.1007/978-3-031-29786-1_14) [https://arxiv.org/pdf/2301.13476.pdf](https://arxiv.org/pdf/2301.13476.pdf)
 
-**C-13: Automotive Perception Software Development: An Empirical Investigation into Data, Annotation, and Ecosystem Challenges.**
-HM Heyn, KM Habibullah, E Knauss, J Horkoff, M Borg, A Knauss, PJ Li. 2023. Proceedings of the 2nd International Conference on AI Engineering (CAIN). [https://doi.org/10.1109/CAIN58948.2023.00011](https://doi.org/10.1109/CAIN58948.2023.00011) [https://arxiv.org/pdf/2303.05947](https://arxiv.org/pdf/2303.05947)
+**C-13: Automotive Perception Software Development: An Empirical Investigation into Data, Annotation, and Ecosystem Challenges.** HM Heyn, KM Habibullah, E Knauss, J Horkoff, M Borg, A Knauss, PJ Li. 2023. Proceedings of the 2nd International Conference on AI Engineering (CAIN). [https://doi.org/10.1109/CAIN58948.2023.00011](https://doi.org/10.1109/CAIN58948.2023.00011) [https://arxiv.org/pdf/2303.05947](https://arxiv.org/pdf/2303.05947)
 
 **C-12: Structural causal models as boundary objects in AI system development.** HM Heyn, E Knauss. 2022. Proceedings of the 1st International Conference on AI Engineering (CAIN). [https://doi.org/10.1145/3522664.3528615](https://doi.org/10.1145/3522664.3528615)
 
 **C-11: VEDLIoT: very efficient deep learning in IoT.** M Kaiser, R Griessl, N Kucza, C Haumann, L Tigges, K Mika, ..., HM Heyn.
 2022 Design, Automation & Test in Europe Conference & Exhibition (DATE), 963-968. [https://doi.org/10.23919/DATE54114.2022.9774653](https://doi.org/10.23919/DATE54114.2022.9774653) [https://arxiv.org/pdf/2207.00675](https://arxiv.org/pdf/2207.00675)
 
-**C-10: Setting AI in context: a case study on defining the context and operational design domain for automated driving.** HM Heyn, P Subbiah, J Linder, E Knauss, O Eriksson. Requirements Engineering: Foundation for Software Quality: 28th International Working Conference, REFSQ 2022. [https://doi.org/10.1007/978-3-030-98464-9_16](https://doi.org/10.1007/978-3-030-98464-9_16) [https://arxiv.org/pdf/2201.11451](https://arxiv.org/pdf/2201.11451)
+**C-10: Setting AI in context: a case study on defining the context and operational design domain for automated driving.** HM Heyn, P Subbiah, J Linder, E Knauss, O Eriksson. 2022. Requirements Engineering: Foundation for Software Quality: 28th International Working Conference, REFSQ 2022. [https://doi.org/10.1007/978-3-030-98464-9_16](https://doi.org/10.1007/978-3-030-98464-9_16) [https://arxiv.org/pdf/2201.11451](https://arxiv.org/pdf/2201.11451)
 
 **C-9: Requirement engineering challenges for ai-intense systems development.** HM Heyn, E Knauss, AP Muhammad, O Eriksson, J Linder, P Subbiah, SK Pradhan, S Tungal. 2021. IEEE/ACM 1st Workshop on AI Engineering-Software Engineering for AI (WAIN 2021). [https://doi.org/10.1109/WAIN52551.2021.00020](https://doi.org/10.1109/WAIN52551.2021.00020) [https://arxiv.org/pdf/2103.10270](https://arxiv.org/pdf/2103.10270)
 
@@ -68,10 +81,9 @@ HM Heyn, KM Habibullah, E Knauss, J Horkoff, M Borg, A Knauss, PJ Li. 2023. Proc
 
 **C-7: Distributed sensing of loads acting against the hull of a stationkeeping vessel in ice.** HM Heyn, R Skjetne, F Scibilia. 2018. International Conference on Offshore Mechanics and Arctic Engineering. [https://doi.org/10.1115/OMAE2018-78579](https://doi.org/10.1115/OMAE2018-78579) [Link to pre-print](https://drive.google.com/file/u/0/d/1BSjx-s_Oj3EWp3TBZtKmE_WdrJ-w2Kec/view)
 
-**C-6: Distributed motion sensing on ships.** HM Heyn, G Udjus, R Skjetne. IEEE OCEANS 2017. Anchorage, 1-9. [Link to pre-print](https://drive.google.com/file/u/0/d/1ttoMfKyt154IwTei1uc6lYlkfzoqs9Ll/view)
+**C-6: Distributed motion sensing on ships.** HM Heyn, G Udjus, R Skjetne. 2017. IEEE OCEANS 2017. Anchorage, 1-9. [Link to pre-print](https://drive.google.com/file/u/0/d/1ttoMfKyt154IwTei1uc6lYlkfzoqs9Ll/view)
 
-**C-5: A system for automated vision-based sea-ice concentration detection and floe-size distribution indication from an icebreaker.** HM Heyn, M Knoche, Q Zhang, R Skjetne. 2017.
-International Conference on Offshore Mechanics and Arctic Engineering. [https://doi.org/10.1115/OMAE2017-61822](https://doi.org/10.1115/OMAE2017-61822) [Link to pre-print](https://www.researchgate.net/profile/Hans-Martin-Heyn/publication/320209692_A_System_for_Automated_Vision-Based_Sea-Ice_Concentration_Detection_and_Floe-Size_Distribution_Indication_From_an_Icebreaker/links/607017daa6fdcc5f7790b3e6/A-System-for-Automated-Vision-Based-Sea-Ice-Concentration-Detection-and-Floe-Size-Distribution-Indication-From-an-Icebreaker.pdf)
+**C-5: A system for automated vision-based sea-ice concentration detection and floe-size distribution indication from an icebreaker.** HM Heyn, M Knoche, Q Zhang, R Skjetne. 2017. International Conference on Offshore Mechanics and Arctic Engineering. [https://doi.org/10.1115/OMAE2017-61822](https://doi.org/10.1115/OMAE2017-61822) [Link to pre-print](https://www.researchgate.net/profile/Hans-Martin-Heyn/publication/320209692_A_System_for_Automated_Vision-Based_Sea-Ice_Concentration_Detection_and_Floe-Size_Distribution_Indication_From_an_Icebreaker/links/607017daa6fdcc5f7790b3e6/A-System-for-Automated-Vision-Based-Sea-Ice-Concentration-Detection-and-Floe-Size-Distribution-Indication-From-an-Icebreaker.pdf)
 
 **C-4: Modeling, parameter identification and thruster-assisted position mooring of c/s inocean cat i drillship.** J Bjørnø, HM Heyn, R Skjetne, AR Dahl, P Frederich. 2017. International Conference on Offshore Mechanics and Arctic Engineering. [Link to pre-print](https://www.researchgate.net/profile/Jon-Bjorno/publication/320208954_Modeling_Parameter_Identification_and_Thruster-Assisted_Position_Mooring_of_CS_Inocean_Cat_I_Drillship/links/5dad4f3a92851c577eb94434/Modeling-Parameter-Identification-and-Thruster-Assisted-Position-Mooring-of-C-S-Inocean-Cat-I-Drillship.pdf)
 
@@ -82,7 +94,7 @@ International Conference on Offshore Mechanics and Arctic Engineering. [https://
 
 **C-1: Estimation of forces caused by ship-ice interaction using on-board sensor measurements.** HM Heyn, R Skjetne. 2015. Proceedings of the International Conference on Port and Ocean Engineering under Arctic Conditions. [http://www.poac.com/Papers/2015/pdf/poac15Final00132.pdf](http://www.poac.com/Papers/2015/pdf/poac15Final00132.pdf)
 
-## Magazine articles, book chapters, and other publications
+## Book chapters, magazine articles, tutorials and other publications
 **M-5: Introduction to Causal Inference for Software Engineering.** J Siebert, J Frattini, HM Heyn, R Pietrantuono. 2026. Tutorial at the 34th ACM International Conference on the Foundations of Software Engineering (FSE 2026). [https://conf.researchr.org/track/fse-2026/fse-2026-tutorials](https://conf.researchr.org/track/fse-2026/fse-2026-tutorials)
 
 **M-4: Tutorial Debriefing: Applied Statistical Causal Inference in Requirements Engineering.** J Frattini, HM Heyn, R Feldt, R Torkar. 2025. Tutorial at RE'25 conference. [https://arxiv.org/abs/2511.03875](https://arxiv.org/abs/2511.03875)
