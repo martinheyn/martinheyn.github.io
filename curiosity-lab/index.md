@@ -13,14 +13,14 @@ The Curiosity Lab is a research group **in formation**. If you're a student or r
 
 Much of environmental data science is about *what* will happen: forecasting, classifying, detecting. The Curiosity Lab is about the question that comes before and after that: **why?** Why does a measured concentration rise on sunny days? Why does a system tip from one state into another? Which of many correlated drivers is actually the cause?
 
-We apply modern computational methods to curiosity-driven questions like these about the environment, and aim for answers that are *explainable* and *checkable*, not only predictive.
+In this lab, we develop and apply modern computational methods to curiosity-driven questions like these about the environment. We want to help scientist to understand *why* something is happening in our environment, and not only to predict the next data points.
 
 ## Methods
 
-- **Causal inference:** structural causal models and causal discovery, to separate cause from correlation in observational environmental data.
-- **Information theory:** transfer entropy and related measures, to detect directed influence between time series.
-- **Machine learning and AI:** used where it helps, guided by domain knowledge rather than replacing it.
-- **Data quality and software engineering:** reliable research software and well-specified data requirements, so the results can be trusted and reproduced.
+- **Causal inference:** integration of expert prior knowledge in AI through structural causal models, human-machine collaborative causal discovery, separate cause from correlation in observational environmental data.
+- **Information theory:** signal decomposition, transfer entropy and related measures to detect directed influence between time series.
+- **Machine learning and AI:** thoughtful and explainable use of AI methods 
+- **Data quality and software engineering:** reliable research software and well-specified data requirements
 
 ## Selected work
 

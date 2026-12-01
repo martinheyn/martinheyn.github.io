@@ -31,7 +31,7 @@ Add new items at the top. Format:  - [Mon YYYY]{.date} What happened, with [a li
 -->
 
 ::: {.news}
-- [2026]{.date} Paper *Data Challenges in AI Systems and their Solutions* (with Y Peng and J Horkoff) accepted in the *Requirements Engineering Journal*. [Pre-print](https://doi.org/10.21203/rs.3.rs-8077403/v1)
+- [December 2026]{.date} Paper *Data Challenges in AI Systems and their Solutions* (with Y Peng and J Horkoff) accepted in the *Requirements Engineering Journal*. [Pre-print](https://doi.org/10.21203/rs.3.rs-8077403/v1)
 - [September 2026]{.date} I'm co-organising the [CauSE'27 workshop](https://causality-software-engineering.github.io/cause-workshop-2027/) on causal methods in software engineering.
 - [June 2026]{.date} Tutorial *Introduction to Causal Inference for Software Engineering* at [FSE 2026](https://conf.researchr.org/track/fse-2026/fse-2026-tutorials).
 - [February 2026]{.date} New paper in *Atmospheric Chemistry and Physics* on causal inference for mercury levels in seawater. [Read it](https://doi.org/10.5194/acp-26-4785-2026)
