@@ -1,0 +1,34 @@
+project:
+  type: website
+  resources:
+    - cv.pdf
+
+website:
+  title: "Hans-Martin Heyn"
+  site-url: https://martinheyn.github.io
+  description: "Software Engineering for AI"
+  open-graph:
+    locale: se_SE
+  twitter-card:
+    creator: "@martin_heyn"
+  comments:
+    utterances:
+      repo: martinheyn/martinheyn_webdev
+  navbar:
+    left:
+      - text: "Home"
+        href: index.html
+      - text: "Papers"
+        href: papers
+      - text: "Service"
+        href: service
+      - text: "Available Theses"
+        href: theses
+
+  page-footer:
+    center: "© Copyright 2024 Hans-Martin Heyn. CC-BY-NC 4.0., except if stated otherwise."
+  cookie-consent: true
+format:
+  html:
+    theme: [yeti]
+    css: styles.css
