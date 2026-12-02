@@ -1,9 +1,7 @@
 ---
 title: "Curiosity Lab"
-subtitle: "Environmental informatics: modern computational methods for curiosity-driven environmental questions."
+subtitle: "Environmental informatics: modern computational methods for answering curiosity-driven environmental questions."
 ---
-
-<!-- DRAFT: written from your description; please edit freely. -->
 
 ::: {.note-box}
 The Curiosity Lab is a research group **in formation**. If you're a student or researcher who'd like to get involved, please get in touch by e-mail.
