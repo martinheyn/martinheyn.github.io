@@ -12,13 +12,14 @@ website:
   open-graph:
     locale: en_GB
   navbar:
+    # Each entry's colour is set by its position (assets/light.scss, dark.scss)
     right:
       - text: "Home"
         href: index.md
-      - text: "Publications"
-        href: papers/index.md
       - text: "Curiosity Lab"
         href: curiosity-lab/index.md
+      - text: "Publications"
+        href: papers/index.md
       - text: "Teaching"
         href: teaching/index.md
       - text: "Supervision"

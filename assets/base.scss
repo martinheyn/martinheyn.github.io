@@ -66,6 +66,22 @@ h3 { font-size: 1.15rem; margin-top: 2rem; }
 }
 .navbar .nav-link.active { font-weight: 600; }
 
+// Each section has its own colour: a bar under the active entry,
+// and the same colour on hover.
+.navbar .nav-link {
+  box-shadow: inset 0 -3px 0 transparent;
+}
+// Order must match the navbar order in _quarto.yml (Quarto rewrites the
+// link URLs at runtime, so we select by position, not by href).
+$nav-sections: $nav-home, $nav-curiosity, $nav-publications,
+               $nav-teaching, $nav-supervision, $nav-service;
+@each $c in $nav-sections {
+  .navbar-nav > .nav-item:nth-child(#{index($nav-sections, $c)}) > .nav-link {
+    &:hover, &:focus-visible { box-shadow: inset 0 -3px 0 $c; text-decoration: none; }
+    &.active { box-shadow: inset 0 -3px 0 $c; }
+  }
+}
+
 // ---------- Footer ----------
 .nav-footer {
   border-top: 1px solid $rule;
@@ -85,7 +101,7 @@ h3 { font-size: 1.15rem; margin-top: 2rem; }
     height: 168px;
     object-fit: cover;
     object-position: 50% 20%;
-    border-radius: 50%;
+    border-radius: 0;
     flex-shrink: 0;
   }
   h1 {

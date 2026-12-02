@@ -18,7 +18,7 @@ pagetitle: "Hans-Martin Heyn"
 
 ## About
 
-I'm a senior lecturer at the [Department of Computer Science and Engineering](https://www.gu.se/en/computer-science-engineering), shared by the University of Gothenburg (GU) and Chalmers University of Technology in Sweden. I also serve as Director of Studies for the Master's programmes in Software and AI Engineering at GU and Software Engineering at Chalmers.
+I'm a senior lecturer at the [Department of Computer Science and Engineering](https://www.gu.se/en/computer-science-engineering), shared by the University of Gothenburg (GU) and Chalmers University of Technology in Sweden. I'm also the Director of the Master Programmes in Software and AI Engineering at GU and in Software Engineering at Chalmers.
 
 My research is on Software Engineering for AI, distributed cyber-physical systems, and environmental informatics. I'm especially interested in studying about how prior knowledge about a problem domain can be integrated into AI by for example setting requirements for training data and for data at runtime. Causal modelling, information theory, and transfer entropy offer methods I find most promising for this research. In the [Curiosity Lab](curiosity-lab/index.md) I develop and apply methods for answering curiosity-driven environmental questions.
 

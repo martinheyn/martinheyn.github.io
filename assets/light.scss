@@ -1,15 +1,23 @@
 /*-- scss:defaults --*/
-// Light palette: off-white paper, ink text, slate-teal accent (ice / ocean).
-$body-bg:        #fbfaf7;
-$body-color:     #1f2628;
-$text-muted:     #5f6b6e;
-$accent:         #2c6a73;   // slate teal — 5.9:1 on $body-bg
-$accent-soft:    #e6efef;   // tinted background for pills / callouts
-$rule:           #e3e1db;   // hairlines
+// Light palette: plain white page, ink text, dark forest-green accent.
+$body-bg:        #ffffff;
+$body-color:     #1f2421;
+$text-muted:     #5d6661;
+$accent:         #1f5a36;   // dark forest green — 8.4:1 on white
+$accent-soft:    #e8f1eb;   // tinted background for pills / callouts
+$rule:           #e4e6e4;   // hairlines
 $link-color:     $accent;
 $primary:        $accent;
 $navbar-bg:      $body-bg;
-$navbar-fg:      #3c4749;
-$navbar-hl:      $accent;
+$navbar-fg:      #3a423d;
+$navbar-hl:      $body-color;
 $footer-bg:      $body-bg;
 $footer-fg:      $text-muted;
+
+// Navbar: one colour per section (underline under the active / hovered entry)
+$nav-home:         #4a4f4c;  // graphite
+$nav-publications: #b04a45;  // calm brick red
+$nav-curiosity:    #1f5a36;  // forest green
+$nav-teaching:     #2b62a0;  // blue
+$nav-supervision:  #e0b021;  // yellow
+$nav-service:      #6f4fa3;  // purple

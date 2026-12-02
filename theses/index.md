@@ -1,13 +1,18 @@
 ---
 title: "Supervision"
-subtitle: "Master's theses I supervise, and how to write a thesis with me."
+subtitle: "Bachelor's and master's theses I supervise, and how to write a thesis with me."
 ---
 
-::: {.note-box}
-### Thesis topics for 2027
-I will in September announce the thesis topics for 2027. Please contact me by e-mail if you are interested in writing a thesis in my research group.
+## Currently supervised theses
 
-An overview of further available thesis topics is published on our [institute's project website](https://chalmers.instructure.com/courses/9162).
+<!-- Ongoing theses. When one is finished, give it the next TH number and move it to the list below. -->
+
+::: {.publist}
+**GuardGap.** M. Hilding. Master's thesis, January–June 2027. Abstract to come.
+
+**PollenID: Identifying which plants a bee has visited from mixed pollen samples.** E. Rehman, A. Vorona, T. Zajíc, M. Neagoe, A. I. Griebel. Bachelor's thesis, March–June 2027. Abstract to come.
+
+**FlowerWatch: Tracking flowering phenology in Arctic time-lapse images.** O. Hansson, J. Dickson, S. Vingård Larsson. Bachelor's thesis, March–June 2027. Abstract to come.
 :::
 
 ## Previously supervised master's theses
