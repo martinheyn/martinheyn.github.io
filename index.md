@@ -11,7 +11,7 @@ pagetitle: "Hans-Martin Heyn"
 [Senior Lecturer in Software Engineering for AI and Environmental Informatics<br>University of Gothenburg & Chalmers University of Technology]{.hero-role}
 
 ::: {.pills}
-[Email](mailto:heynatchalmers.se) [CV](cv.pdf) [Google Scholar](https://scholar.google.com/citations?user=Pd5pmvQAAAAJ) [ORCID](https://orcid.org/0000-0003-2402-304X) [GitHub](https://github.com/martinheyn) [LinkedIn](https://www.linkedin.com/in/hans-martin-heyn-308461155)
+[Email](mailto:heynatchalmers.se) [CV](cv.pdf) [Google Scholar](https://scholar.google.com/citations?user=Pd5pmvQAAAAJ) [ORCID](https://orcid.org/0000-0002-2427-6875) [GitHub](https://github.com/martinheyn) [LinkedIn](https://www.linkedin.com/in/hans-martin-heyn-308461155)
 :::
 :::
 :::
@@ -25,10 +25,6 @@ My research is on Software Engineering for AI, distributed cyber-physical system
 If you have a question about my research or teaching, please send me an e-mail. I will answer as soon as possible, given that my little daughter allows me a moment of time :)
 
 ## News
-
-<!--
-Add new items at the top. Format:  - [Mon YYYY]{.date} What happened, with [a link](https://...).
--->
 
 ::: {.news}
 - [December 2026]{.date} Paper *Data Challenges in AI Systems and their Solutions* (with Y Peng and J Horkoff) accepted in the *Requirements Engineering Journal*. [Pre-print](https://doi.org/10.21203/rs.3.rs-8077403/v1)
