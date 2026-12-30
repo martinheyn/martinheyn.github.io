@@ -1,7 +1,18 @@
 ---
-title: "Curiosity Lab"
-subtitle: "Environmental informatics: modern computational methods for answering curiosity-driven environmental questions."
+pagetitle: "Curiosity Lab"
 ---
+
+::: {.lab-header}
+# ![Curiosity Lab](curiosity-lab-logo-wordmark.svg){.logo-on-light} ![Curiosity Lab](curiosity-lab-logo-wordmark-white.png){.logo-on-dark} {#curiosity-lab}
+
+[Environmental informatics: modern computational methods for answering curiosity-driven environmental questions.]{.lab-tagline}
+:::
+
+::: {.lab-affiliation}
+[![](ai-engineering-lab-logo.png){fig-alt="AI Engineering Lab"}](https://www.gu.se/en/research/ai-engineering-lab)
+
+The Curiosity Lab is part of the [AI Engineering Lab](https://www.gu.se/en/research/ai-engineering-lab) at the University of Gothenburg and Chalmers University of Technology.
+:::
 
 ::: {.note-box}
 The Curiosity Lab is a research group **in formation**. If you're a student or researcher who'd like to get involved, please get in touch by e-mail.
